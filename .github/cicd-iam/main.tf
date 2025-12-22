@@ -1,5 +1,24 @@
+# iam.tf - Complete IAM configuration for GitHub Actions OIDC
+# All variables, resources, and outputs in one file
 
+terraform {
+  required_version = ">= 1.6.0"
+
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "~> 5.0"
+    }
+  }
+}
+
+provider "aws" {
+  region = "eu-central-1"
+}
+
+# ===================================
 # VARIABLES (Local to this file)
+# ===================================
 
 locals {
   project_name            = "aws-ecs-app"
