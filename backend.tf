@@ -1,6 +1,6 @@
 terraform {
 backend "s3" {
-    bucket         = "terraform-state-ecs-2115-fargate"  # Change this to your unique bucket name
+    bucket         = "ecs-app-terraform-2115-state"  # Change this to your unique bucket name
     key            = "ecs-fargate/terraform.tfstate"
     region         = "eu-central-1"
     encrypt        = true
