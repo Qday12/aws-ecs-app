@@ -16,7 +16,7 @@ resource "aws_ecr_repository" "main" {
   }
 }
 
-# ECR Lifecycle Policy (keep last 10 images)
+# ECR Lifecycle Policy
 resource "aws_ecr_lifecycle_policy" "main" {
   repository = aws_ecr_repository.main.name
 
