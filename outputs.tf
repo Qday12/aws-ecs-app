@@ -43,7 +43,7 @@ output "ecs_service_name" {
   value       = module.ecs.service_name
 }
 
-output "cloudwatch_log_group" {
-  description = "CloudWatch log group name"
-  value       = aws_cloudwatch_log_group.ecs_logs.name
-}
+#output "cloudwatch_log_group" {
+#  description = "CloudWatch log group name"
+#  value       = aws_cloudwatch_log_group.ecs_logs.name
+#}

@@ -63,10 +63,10 @@ variable "alb_security_group_id" {
   type        = string
 }
 
-variable "cloudwatch_log_group" {
-  description = "CloudWatch log group name"
-  type        = string
-}
+#variable "cloudwatch_log_group" {
+#  description = "CloudWatch log group name"
+#  type        = string
+#}
 
 variable "aws_region" {
   description = "AWS region"

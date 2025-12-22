@@ -55,6 +55,6 @@ module "ecs" {
   docker_image_tag     = var.docker_image_tag
   target_group_arn     = module.alb.target_group_arn
   alb_security_group_id = module.alb.alb_security_group_id
-  cloudwatch_log_group = aws_cloudwatch_log_group.ecs_logs.name
+  #cloudwatch_log_group = aws_cloudwatch_log_group.ecs_logs.name
   aws_region           = var.aws_region
 }
