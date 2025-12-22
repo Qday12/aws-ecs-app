@@ -101,6 +101,8 @@ resource "aws_iam_role_policy" "github_plan_policy" {
           "ecr:Describe*",
           "ecr:List*",
           "ecr:GetAuthorizationToken",
+          "ecr:GetLifecyclePolicy",
+          "ecr:GetRepositoryPolicy",
           "elasticloadbalancing:Describe*",
           "logs:Describe*",
           "logs:List*",
@@ -108,6 +110,7 @@ resource "aws_iam_role_policy" "github_plan_policy" {
           "iam:List*",
           "autoscaling:Describe*",
           "application-autoscaling:Describe*",
+          "application-autoscaling:ListTagsForResource",
           "cloudwatch:Describe*",
           "cloudwatch:List*"
         ]
