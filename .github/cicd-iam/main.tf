@@ -24,7 +24,7 @@ locals {
   project_name            = "aws-ecs-app"
   environment             = "dev"
   aws_region              = "eu-central-1"
-  github_repository       = "qday12/aws-ecs-app"
+  github_repository       = "Qday12/aws-ecs-app"
   terraform_state_bucket  = "ecs-app-terraform-2115-state"
   terraform_lock_table    = "ecs-app-terraform-state"
 }
