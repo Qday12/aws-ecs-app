@@ -11,6 +11,11 @@ resource "aws_ecs_cluster" "main" {
     Name = "${var.project_name}-${var.environment}-cluster"
   }
 }
+# CloudWatch Log Group
+resource "aws_cloudwatch_log_group" "ecs_logs" {
+  name              = "/ecs/hello-api"
+  retention_in_days = 7
+}
 
 # IAM Role for ECS Task Execution
 resource "aws_iam_role" "ecs_task_execution_role" {
@@ -123,7 +128,8 @@ resource "aws_ecs_task_definition" "main" {
       logConfiguration = {
         logDriver = "awslogs"
         options = {
-          "awslogs-group"         = var.cloudwatch_log_group
+          #"awslogs-group"         = var.cloudwatch_log_group
+          "awslogs-group"         = aws_cloudwatch_log_group.ecs_logs.name
           "awslogs-region"        = var.aws_region
           "awslogs-stream-prefix" = "ecs"
         }

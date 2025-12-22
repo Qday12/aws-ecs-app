@@ -27,12 +27,6 @@ module "ecr" {
   environment  = var.environment
 }
 
-# CloudWatch Log Group
-resource "aws_cloudwatch_log_group" "ecs_logs" {
-  name              = "/ecs/hello-api"
-  retention_in_days = 7
-}
-
 # Application Load Balancer Module
 module "alb" {
   source = "./modules/alb"
