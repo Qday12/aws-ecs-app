@@ -27,3 +27,7 @@ max_count        = 2
 
 # Docker Image
 docker_image_tag = "latest"
+
+# IAM
+github_org  = "qday12"
+github_repo = "aws-ecs-app"

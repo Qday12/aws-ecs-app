@@ -58,3 +58,4 @@ module "ecs" {
   #cloudwatch_log_group = aws_cloudwatch_log_group.ecs_logs.name
   aws_region           = var.aws_region
 }
+
